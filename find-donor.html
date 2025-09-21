@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Find Donor • BloodConnect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="inner">
+      <div class="brand"><span class="drop"></span> BloodConnect</div>
+      <ul>
+        <li><a class="link" href="index.html">Home</a></li>
+        <li><a class="link active" href="find-donor.html">Find Donor</a></li>
+        <li><a class="link" href="request-blood.html">Request Blood</a></li>
+        <li><a class="link" href="about.html">About</a></li>
+        <li><a class="link" href="dashboard.html">Dashboard</a></li>
+        <li><a class="link" href="admin.html">Admin</a></li>
+        <li><a class="btn" href="request-blood.html">Request Blood</a></li>
+      </ul>
+    </div>
+  </nav>
+  <main class="container">
+
+  <h2>Find Donors</h2>
+  <p class="help">Filter by blood type and distance. Click a card to contact a donor.</p>
+  <div class="section form-grid">
+    <div>
+      <label>Blood Type</label>
+      <select>
+        <option>Any</option>
+        <option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option>
+      </select>
+    </div>
+    <div>
+      <label>Location</label>
+      <input class="input" placeholder="Area or hospital">
+    </div>
+    <div>
+      <label>Radius</label>
+      <select>
+        <option>Within 5 km</option>
+        <option>Within 10 km</option>
+        <option>Within 25 km</option>
+        <option>Any distance</option>
+      </select>
+    </div>
+    <div style="align-self:end"><a class="btn" href="#">Search</a></div>
+  </div>
+  <div class="grid">
+    <div class="cards" style="grid-column: span 7">
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h3>Akash Rahman • <span class="badge">B-</span></h3>
+          <span class="badge green">Available</span>
+        </div>
+        <p class="help">Mirpur, Dhaka • Last donated: 5 months ago • 3 past donations</p>
+        <div class="cta-row">
+          <a class="btn" href="tel:01700000000">Call</a>
+          <a class="btn secondary" href="mailto:akash@example.com">Email</a>
+        </div>
+      </div>
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h3>Nusrat Jahan • <span class="badge">O+</span></h3>
+          <span class="badge red">Not available</span>
+        </div>
+        <p class="help">Uttara, Dhaka • Last donated: 2 months ago • 5 past donations</p>
+        <div class="cta-row">
+          <a class="btn secondary" href="#">Message</a>
+        </div>
+      </div>
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <h3>Mahin • <span class="badge">AB-</span></h3>
+          <span class="badge green">Available</span>
+        </div>
+        <p class="help">Dhanmondi, Dhaka • Last donated: 7 months ago • 2 past donations</p>
+        <div class="cta-row">
+          <a class="btn" href="#">Contact</a>
+        </div>
+      </div>
+    </div>
+    <div class="card map" style="grid-column: span 5">
+      Map placeholder (Google Maps can go here)
+    </div>
+  </div>
+
+  </main>
+  <footer class="footer">
+    <div class="inner container">© 2025 BloodConnect — A community blood donor finder.</div>
+  </footer>
+</body>
+</html>
